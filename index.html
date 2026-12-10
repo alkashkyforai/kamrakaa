@@ -18,10 +18,7 @@
     />
     <meta property="og:type" content="website" />
     <meta name="theme-color" content="#0e111a" />
-    <link
-      rel="icon"
-      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%230e111a'/><text x='50' y='68' font-size='56' text-anchor='middle'>🕌</text></svg>"
-    />
+    <link rel="icon" type="image/png" href="icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -280,15 +277,22 @@
         letter-spacing: -0.01em;
       }
       .brand i {
-        width: 36px;
-        height: 36px;
-        border-radius: 12px;
-        background: linear-gradient(135deg, var(--gold), var(--gold2));
-        display: grid;
-        place-items: center;
-        font-style: normal;
-        box-shadow: 0 8px 24px -8px rgba(255, 224, 94, 0.55);
-      }
+          width: 36px;
+          height: 36px;
+          border-radius: 12px;
+          background: #0e111a;          /* matches the black in your icon */
+          display: grid;
+          place-items: center;
+          font-style: normal;
+          overflow: hidden;
+          box-shadow: 0 8px 24px -8px rgba(255, 224, 94, 0.55);
+        }
+      .brand i img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          display: block;
+        }
       .brand .ar {
         font-family: var(--arfont);
         color: var(--gold);
@@ -1494,7 +1498,7 @@
     <header id="hdr">
       <div class="wrap bar">
         <a class="brand" href="#top"
-          ><i>🕌</i>KamRakaa <span class="ar" lang="ar">· كام ركعة</span></a
+          ><i><img src="icon.png" alt="" width="36" height="36" /></i>KamRakaa <span class="ar" lang="ar">· كام ركعة</span></a
         >
         <nav class="links" aria-label="Sections">
           <a href="#features">Features</a><a href="#how">How it works</a
